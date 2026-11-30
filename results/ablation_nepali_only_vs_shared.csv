@@ -1,0 +1,5 @@
+setting,# neurons,ne,en,zh,es,ar
+baseline,0,5.03,14.88,19.44,10.82,12.41
+Nepali-only OFF,450,24.25,15.33,23.78,10.95,12.64
+random (same count as Nepali-only) OFF,450,5.1,15.04,19.72,10.91,12.65
+shared ne+others OFF,193,11.98,15.36,21.12,411.78,2280.65
