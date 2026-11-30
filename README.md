@@ -201,7 +201,7 @@ Four versions of Qwen3-1.7B were compared on the **same data, in the same order,
 
 Final training loss: LoRA 0.93, Nepali neurons 0.96, random neurons 1.02.
 
-![Fine-tuning comparison](results/02_finetune/finetune_comparison.png)
+![Fine-tuning comparison](results/02_fine_tune/finetune_comparison.png)
 
 **Findings**
 - **Neuron-only fine-tuning nearly matches LoRA on Nepali.** −41% vs −43% on Nepali instructions, and essentially tied on Nepali Wikipedia (4.02 vs 4.01), while training **~25% faster** (21 vs 28 minutes).
