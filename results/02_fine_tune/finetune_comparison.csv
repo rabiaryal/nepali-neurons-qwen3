@@ -1,0 +1,5 @@
+method,trainable_params,train_min,instr_ppl_ne ↓,wiki_ppl_ne ↓,wiki_ppl_en ↓,chrF ↑,nepali_% ↑,hindi_%
+base (no training),0,0.0,4.549,4.942,15.897,9.0,77.5,12.5
+Nepali neurons,2641920,21.1,2.673,4.019,15.983,8.57,67.5,0.0
+random neurons (control),2641920,21.1,2.837,4.182,15.544,8.39,75.0,2.5
+LoRA r=2,2179072,28.0,2.586,4.01,13.551,8.97,75.0,0.0
